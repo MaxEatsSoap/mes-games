@@ -1,18 +1,31 @@
-
 {
   "version": 1,
   "games": [
     {
       "id": "block-battle",
       "title": "Block Battle",
-      "description": "A PVP Block Game Inspired By The Minigames By 4j Studios.",
+      "description": "Fast chaotic arena fighter.",
       "developer": "MES Development",
+      "category": "game",
       "tags": ["action", "pvp"],
       "thumbnail": "https://raw.githubusercontent.com/MaxEatsSoap/mes-games/refs/heads/main/block-battle-thumb.png",
       "downloadUrl": "https://raw.githubusercontent.com/MaxEatsSoap/mes-games/refs/heads/main/block-battle.zip",
       "version": "1.0.0",
       "featured": true,
       "releaseDate": "2026-11-15"
+    },
+    {
+      "id": "example-app",
+      "title": "Example App",
+      "description": "A native Windows application.",
+      "developer": "MES Development",
+      "category": "app",
+      "tags": ["utility"],
+      "thumbnail": "https://raw.githubusercontent.com/MaxEatsSoap/mes-games/refs/heads/main/example-app-thumb.png",
+      "downloadUrl": "https://raw.githubusercontent.com/MaxEatsSoap/mes-games/refs/heads/main/example-app.zip",
+      "version": "1.0.0",
+      "featured": false,
+      "releaseDate": "2026-12-01"
     }
   ]
 }
