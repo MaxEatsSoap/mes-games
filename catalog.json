@@ -12,7 +12,7 @@
       "version": "1.0.0",
       "featured": true,
       "releaseDate": "2026-11-15"
-     },
+    },
     {
       "id": "deafening-silence",
       "title": "Deafening Silence",
@@ -69,6 +69,18 @@
       "tags": ["adventure", "exploration"],
       "thumbnail": "https://raw.githubusercontent.com/MaxEatsSoap/mes-games/refs/heads/main/twisted-valley-thumb.png",
       "downloadUrl": "https://raw.githubusercontent.com/MaxEatsSoap/mes-games/refs/heads/main/Twisted-Valley.zip",
+      "version": "1.0.0",
+      "featured": false,
+      "releaseDate": "2026-12-01"
+    },
+    {
+      "id": "starving-help",
+      "title": "Starving Help",
+      "description": "A Simple Horror Game Based Off Of Dr Nowhere's Locust.",
+      "developer": "MES Development",
+      "tags": ["horror", "survival"],
+      "thumbnail": "https://raw.githubusercontent.com/MaxEatsSoap/mes-games/refs/heads/main/starving-hell-thumb.png",
+      "downloadUrl": "https://raw.githubusercontent.com/MaxEatsSoap/mes-games/refs/heads/main/starving-hel[.zip",
       "version": "1.0.0",
       "featured": false,
       "releaseDate": "2026-12-01"
