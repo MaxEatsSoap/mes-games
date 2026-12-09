@@ -20,7 +20,7 @@
       "developer": "MES Development",
       "tags": ["horror", "atmosphere"],
       "thumbnail": "https://raw.githubusercontent.com/MaxEatsSoap/mes-games/refs/heads/main/deafening-silence-thumb.png",
-      "downloadUrl": "https://raw.githubusercontent.com/MaxEatsSoap/mes-games/refs/heads/main/Deafening-Silence.zip",
+      "downloadUrl": "https://raw.githubusercontent.com/MaxEatsSoap/mes-games/refs/heads/main/Deafening-Silence..zip",
       "version": "1.0.0",
       "featured": true,
       "releaseDate": "2026-11-30"
@@ -80,10 +80,10 @@
       "developer": "MES Development",
       "tags": ["horror", "survival"],
       "thumbnail": "https://raw.githubusercontent.com/MaxEatsSoap/mes-games/refs/heads/main/starving-hell-thumb.png",
-      "downloadUrl": "https://raw.githubusercontent.com/MaxEatsSoap/mes-games/refs/heads/main/starving-hel[.zip",
+      "downloadUrl": "https://raw.githubusercontent.com/MaxEatsSoap/mes-games/refs/heads/main/Starving-Help.zip",
       "version": "1.0.0",
       "featured": false,
-      "releaseDate": "2026-12-01"
+      "releaseDate": "2026-11-30"
     }
   ]
 }
