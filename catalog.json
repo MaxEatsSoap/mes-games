@@ -84,6 +84,42 @@
       "version": "1.0.0",
       "featured": false,
       "releaseDate": "2026-11-30"
+    },
+    {
+      "id": "neon-drifter-overdrive",
+      "title": "Neon Drifter Overdrive",
+      "description": "Neon Drifter Is A Simple Open World Driving Simulator With Over 25 Modes!",
+      "developer": "MES Development",
+      "tags": ["action", "arcade"],
+      "thumbnail": "https://raw.githubusercontent.com/MaxEatsSoap/mes-games/refs/heads/main/neon-drifter-overdrive-thumb.png",
+      "downloadUrl": "https://raw.githubusercontent.com/MaxEatsSoap/mes-games/refs/heads/main/neon-drifter-overdrive.zip",
+      "version": "1.0.0",
+      "featured": true,
+      "releaseDate": "2026-12-12"
+    },
+    {
+      "id": "neon-drifter-redrifted",
+      "title": "Neon Drifter Redrifted",
+      "description": "REMAKE OF THE ORIGINAL NEON DRIFTER",
+      "developer": "MES Development",
+      "tags": ["action", "arcade"],
+      "thumbnail": "https://raw.githubusercontent.com/MaxEatsSoap/mes-games/refs/heads/main/redrifted-thumb.png",
+      "downloadUrl": "https://raw.githubusercontent.com/MaxEatsSoap/mes-games/refs/heads/main/neon-drifter-redrifted.zip",
+      "version": "1.0.0",
+      "featured": true,
+      "releaseDate": "2026-12-12"
+    },
+    {
+      "id": "the-raiders",
+      "title": "The Raiders",
+      "description": "What Really Happens When The Code Breaks?",
+      "developer": "MES Development",
+      "tags": ["action", "shooter"],
+      "thumbnail": "https://raw.githubusercontent.com/MaxEatsSoap/mes-games/refs/heads/main/raiders-thumb.png",
+      "downloadUrl": "https://raw.githubusercontent.com/MaxEatsSoap/mes-games/refs/heads/main/the-raiders.zip",
+      "version": "1.0.0",
+      "featured": true,
+      "releaseDate": "2026-12-12"
     }
   ]
 }
