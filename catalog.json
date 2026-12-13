@@ -156,6 +156,66 @@
       "version": "1.0.0",
       "featured": true,
       "releaseDate": "2026-12-12"
+    },
+    {
+      "id": "chernobyl-operation-online",
+      "title": "Chernobyl Operation Online",
+      "description": "Enter the exclusion zone together in this online Chernobyl experience.",
+      "developer": "MES Development",
+      "tags": ["action", "multiplayer"],
+      "thumbnail": "https://raw.githubusercontent.com/MaxEatsSoap/mes-games/refs/heads/main/chernobyl-online-thumb.png",
+      "downloadUrl": "https://raw.githubusercontent.com/MaxEatsSoap/mes-games/refs/heads/main/chernobyl-operation-online.zip",
+      "version": "1.0.0",
+      "featured": true,
+      "releaseDate": "2026-12-13"
+    },
+    {
+      "id": "mes-legacy-bundle",
+      "title": "MES Legacy Bundle",
+      "description": "A collection of classic MES Development titles bundled together.",
+      "developer": "MES Development",
+      "tags": ["bundle", "arcade"],
+      "thumbnail": "https://raw.githubusercontent.com/MaxEatsSoap/mes-games/refs/heads/main/mes-legacy-thumb.png",
+      "downloadUrl": "https://raw.githubusercontent.com/MaxEatsSoap/mes-games/refs/heads/main/mes-legacy-bundle.zip",
+      "version": "1.0.0",
+      "featured": true,
+      "releaseDate": "2026-12-13"
+    },
+    {
+      "id": "quiet-hours",
+      "title": "Quiet Hours",
+      "description": "Keep your voice down... something is listening.",
+      "developer": "Singularity Studios",
+      "tags": ["horror", "atmosphere"],
+      "thumbnail": "https://raw.githubusercontent.com/MaxEatsSoap/mes-games/refs/heads/main/quiet-hours-thumb.png",
+      "downloadUrl": "https://raw.githubusercontent.com/MaxEatsSoap/mes-games/refs/heads/main/quiet-hours.zip",
+      "version": "1.0.0",
+      "featured": true,
+      "releaseDate": "2026-12-13"
+    },
+    {
+      "id": "scp-site-19",
+      "title": "SCP: Site 19",
+      "description": "Just A Normal Day At The Site.",
+      "developer": "MES Development",
+      "tags": ["horror", "survival"],
+      "thumbnail": "https://raw.githubusercontent.com/MaxEatsSoap/mes-games/refs/heads/main/scp19-thumb.png",
+      "downloadUrl": "https://raw.githubusercontent.com/MaxEatsSoap/mes-games/refs/heads/main/scp-site-19.zip",
+      "version": "1.0.0",
+      "featured": true,
+      "releaseDate": "2026-12-13"
+    },
+    {
+      "id": "builder-bros-pizza",
+      "title": "Builder Bros Pizza",
+      "description": "Work the shift and keep the orders moving at Builder Bros. Pizza.",
+      "developer": "MES Development",
+      "tags": ["arcade", "simulation"],
+      "thumbnail": "https://raw.githubusercontent.com/MaxEatsSoap/mes-games/refs/heads/main/builder-bros-pizza-thumb.png",
+      "downloadUrl": "https://raw.githubusercontent.com/MaxEatsSoap/mes-games/refs/heads/main/builder-bros-pizza.zip",
+      "version": "1.0.0",
+      "featured": true,
+      "releaseDate": "2026-12-13"
     }
   ]
 }
